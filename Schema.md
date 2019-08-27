@@ -1,0 +1,76 @@
+`Users`
+
+| `column name`     | `data type` | `details`                         |
+|-----------------|-----------|---------------------------------|
+| id              | integer   | not null,  primary key, indexed |
+| username        | string    | not null, unique, indexed       |
+| email           | string    | not null, unique, indexed       |
+| session_token   | string    | not null, unique, indexed       |
+| password_digest | string    | not null                        |
+| about_user      | string    |                                 |
+| created_at      | datetime  | not null                        |
+| updated_at      | datetime  | not null                        |
+
+Notes:
+  - has many: posts
+  - has many: followers
+  - has many: follows (follows many users)
+  - has many: likes (liked posts)
+
+`Posts`
+
+| `column name` | `type`     | `details`                        |
+|-------------|----------|--------------------------------|
+| user_id     | integer  | not null, foreign key, indexed |
+| body        | text     | not null                       |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+Notes:
+  - has one: author (this is the user_id)
+  - has many: likes
+  - has many: comments (do not live alone... nested resource???)
+
+`Comments`
+
+| `column name` | `type`     | `details`                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| user_id     | integer  | not null, foreign key, indexed |
+| post_id     | integer  | not null, foreign key, indexed |
+| body        | text     | not null                       |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+Notes:
+  - has one: author (this is the user_id)
+  - has one: post (this is where the comment is posted)
+
+
+`Likes`
+
+| `column name` | `type`     | `details`                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| user_id     | integer  | not null, foreign key, indexed |
+| post_id     | integer  | not null, foreign key, indexed |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+Notes:
+  - has one: liker (this is the user who liked the post)
+  - has one: post (this the post that was liked)
+
+`Followings`
+
+| `column name` | `data type` | `details`                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| follower_id | integer   | not null, indexed, foreign key |
+| followed_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+Notes:
+  - follower_id is the user who is following another user
+  - followed_id is the user who is being followed
