@@ -93,6 +93,9 @@
       }
     }
   },
+  ui: {
+    loading: true/false
+  },
   errors: {
     login: ["Incorrect username/password combination"],
     postForm: ["Post image URL cannot be blank"],
