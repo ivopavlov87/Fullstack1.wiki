@@ -25,6 +25,7 @@ Notes:
 | user_id       | integer  | not null, foreign key, indexed |
 | body          | text     | not null                       |
 | img_url       | text     | not null                       |
+| like_count    | integer  |                                |
 | created_at    | datetime | not null                       |
 | updated_at    | datetime | not null                       |
 
