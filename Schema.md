@@ -1,15 +1,16 @@
 `Users`
 
-| `column name`     | `data type` | `details`                         |
-|-----------------|-----------|---------------------------------|
-| id              | integer   | not null,  primary key, indexed |
-| username        | string    | not null, unique, indexed       |
-| email           | string    | not null, unique, indexed       |
-| session_token   | string    | not null, unique, indexed       |
-| password_digest | string    | not null                        |
-| about_user      | string    |                                 |
-| created_at      | datetime  | not null                        |
-| updated_at      | datetime  | not null                        |
+| `column name`     | `data type` | `details`                       |
+|-------------------|-------------|---------------------------------|
+| id                | integer     | not null,  primary key, indexed |
+| username          | string      | not null, unique, indexed       |
+| email             | string      | not null, unique, indexed       |
+| session_token     | string      | not null, unique, indexed       |
+| password_digest   | string      | not null                        |
+| bio               | string      |                                 |
+| follower_count    | integer     |                                 |
+| created_at        | datetime    | not null                        |
+| updated_at        | datetime    | not null                        |
 
 Notes:
   - has many: posts
@@ -19,12 +20,13 @@ Notes:
 
 `Posts`
 
-| `column name` | `type`     | `details`                        |
-|-------------|----------|--------------------------------|
-| user_id     | integer  | not null, foreign key, indexed |
-| body        | text     | not null                       |
-| created_at  | datetime | not null                       |
-| updated_at  | datetime | not null                       |
+| `column name` | `type`   | `details`                      |
+|---------------|----------|--------------------------------|
+| user_id       | integer  | not null, foreign key, indexed |
+| body          | text     | not null                       |
+| img_url       | text     | not null                       |
+| created_at    | datetime | not null                       |
+| updated_at    | datetime | not null                       |
 
 Notes:
   - has one: author (this is the user_id)
