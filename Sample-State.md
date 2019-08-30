@@ -92,7 +92,12 @@
         body: "He is just the sweetest dog ever!"
       }
     }
-  }
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    postForm: ["Post image URL cannot be blank"],
+  },
+  session: { currentUserId: 1 }
 };
 
 ```
