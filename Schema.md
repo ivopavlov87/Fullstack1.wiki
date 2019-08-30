@@ -2,7 +2,7 @@
 
 | `column name`     | `data type` | `details`                       |
 |-------------------|-------------|---------------------------------|
-| id                | integer     | not null,  primary key, indexed |
+| id                | integer     | not null, primary key, indexed  |
 | username          | string      | not null, unique, indexed       |
 | email             | string      | not null, unique, indexed       |
 | session_token     | string      | not null, unique, indexed       |
@@ -22,6 +22,7 @@ Notes:
 
 | `column name` | `type`   | `details`                      |
 |---------------|----------|--------------------------------|
+| id            | integer  | not null, primary key, indexed |
 | user_id       | integer  | not null, foreign key, indexed |
 | body          | text     | not null                       |
 | img_url       | text     | not null                       |
@@ -36,9 +37,9 @@ Notes:
 
 `Comments`
 
-| `column name` | `type`     | `details`                        |
+| `column name` | `type`     | `details`                  |
 |-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
+| id          | integer  | not null, primary key, indexed |
 | user_id     | integer  | not null, foreign key, indexed |
 | post_id     | integer  | not null, foreign key, indexed |
 | body        | text     | not null                       |
@@ -52,9 +53,9 @@ Notes:
 
 `Likes`
 
-| `column name` | `type`     | `details`                        |
+| `column name` | `type`     | `details`                  |
 |-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
+| id          | integer  | not null, primary key, indexed |
 | user_id     | integer  | not null, foreign key, indexed |
 | post_id     | integer  | not null, foreign key, indexed |
 | created_at  | datetime | not null                       |
@@ -66,11 +67,11 @@ Notes:
 
 `Followings`
 
-| `column name` | `data type` | `details`                        |
+| `column name` | `data type` | `details`                  |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, indexed, primary key |
-| follower_id | integer   | not null, indexed, foreign key |
-| followed_id | integer   | not null, indexed, foreign key |
+| id          | integer   | not null, primary key, indexed |
+| follower_id | integer   | not null, foreign key, indexed |
+| followed_id | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
