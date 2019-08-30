@@ -1,1 +1,1 @@
-Welcome to the Fullstack1 wiki!
+Welcome to the Fullstack1, my Instagram clone wiki! Clever name to be determined.
