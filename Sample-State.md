@@ -6,41 +6,41 @@
         id: 1,
         username: "ipavlov",
         email: "ipavlov@email.com",
-        about_user: "Just a city boy, born and raised in South Detroit, he took the midnight train, going anywhere."
+        bio: "Just a city boy, born and raised in South Detroit, he took the midnight train, going anywhere."
       },
       2: {
         id: 2,
         username: "rmohr",
         email: "rmohr@email.com",
-        about_user: "Just a small town girl, living in a lonely world, she took the midnight train, going anywhere."
+        bio: "Just a small town girl, living in a lonely world, she took the midnight train, going anywhere."
       },
       3: {
         id: 3,
         username: "jbridon",
         name: "jbridon@email.com",
-        about_user: "Doesn't stop believing. Living just to find emotion."
+        bio: "Doesn't stop believing. Living just to find emotion."
       }
     },
     posts: {
       1: {
         id: 1,
         userId: 1,
-        caption: "A singer in a smoky room. A smell of wine and cheap perfume"
+        body: "A singer in a smoky room. A smell of wine and cheap perfume"
       },
       2: {
         id: 2,
         userId: 2,
-        caption: "Street lights!"
+        body: "Street lights!"
       },
       3: {
         id: 3,
         userId: 3,
-        caption: "Hiding somewhere in the night!"
+        body: "Hiding somewhere in the night!"
       }
       4: {
         id: 4,
         userId: 1,
-        caption: "Max is the best dog ever!"
+        body: "Max is the best dog ever!"
       }
     },
     likes: {
