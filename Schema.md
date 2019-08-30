@@ -9,6 +9,7 @@
 | password_digest   | string      | not null                        |
 | bio               | string      |                                 |
 | follower_count    | integer     |                                 |
+| followed_accts    | integer     |                                 |
 | created_at        | datetime    | not null                        |
 | updated_at        | datetime    | not null                        |
 
