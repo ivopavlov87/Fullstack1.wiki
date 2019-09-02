@@ -1,4 +1,5 @@
 Welcome to my first full stack project, my Instagram clone wiki, Pictogram!
+
 Welcome to the Pictogram wiki!
 
 # Pictogram Design Documents
