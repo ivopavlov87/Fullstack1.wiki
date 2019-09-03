@@ -7,6 +7,8 @@ Welcome to the Pictogram wiki!
 
 ### [Home](https://github.com/ivopavlov87/Fullstack1/wiki)
 
+### [MVP](https://github.com/ivopavlov87/Fullstack1/wiki/MVP)
+
 ### [Schema](https://github.com/ivopavlov87/Fullstack1/wiki/Schema)
 
 ### [Sample State](https://github.com/ivopavlov87/Fullstack1/wiki/Sample-State)
