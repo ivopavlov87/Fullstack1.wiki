@@ -12,13 +12,7 @@
 
 / 
 
-Clone main page when not logged in (has signup form/login buttons)
-
-***
-
-/
-
-User default page, contains feed from users they follow, must be logged in
+Clone main page when not logged in (has signup form/login buttons), will contain NavBar after user logs in and display follower feed
 
 ***
 
