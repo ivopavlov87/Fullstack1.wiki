@@ -2,7 +2,7 @@
 
 * Root
   * App
-     * Landing splash with sign up/log in that will turn into the NavBar
+     * Landing splash with sign up/log in that will turn into the NavBar on login
      * Other components will go here
      * Footer
 
