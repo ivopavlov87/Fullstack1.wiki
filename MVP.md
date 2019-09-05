@@ -16,9 +16,9 @@ Users can't use certain features without logging in (creating posts, comments & 
 
 Logged in users can create posts
 
-Users can view a list posts
+Users can view posts
 
-Logged in users can edit existing posts
+Logged in users can delete/edit existing posts
 
 4. Likes (09/10/2019, 2 days)
 
@@ -26,14 +26,20 @@ Logged in users can 'like' posts
 
 The like count is displayed for each post
 
-5. Dashboard and Profile (04/11/2018, 1 day)
+5. Comments (04/11/2018, 1 day)
 
-Users have a private feed of posts from followed accounts
+Users can comment on posts and delete their own comments.
 
-Users have a public profile of their own posts
+Comment count is displayed for each post
 
-6. Search Users (04/12/2018, 1 day)
+6. User page profile (04/12/2018, 1 day)
 
-Users can search for other users through text to see that user's profile
+Logged in users can see their own posts on their user profile
+
+Logged in users can follow other users and see who they're following
+
+Logged in users can see who is following them
+
+Logged in users have feed of people they're following
 
 7. Production README (04/13/2018, 0.5 days)
