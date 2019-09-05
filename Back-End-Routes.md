@@ -4,7 +4,7 @@
 
 ## HTML
 
-GET / StaticPagesController#root
+GET / static_pages_controller#root
 
 ***
 
@@ -43,11 +43,11 @@ DELETE request - /api/posts/:id - deletes a post
 
 ### followed accounts
 
-GET request - /api/users/:id/followedAccts - returns accounts followed by user
+GET request - /api/users/:id/followed_accts - returns accounts followed by user
 
-POST request - /api/users/:id/followedAccts - start following an account
+POST request - /api/users/:id/followed_accts - start following an account
 
-DELETE request - /api/users/:id/followedAccts - stop following an account
+DELETE request - /api/users/:id/followed_accts - stop following an account
 
 ### followers
 
