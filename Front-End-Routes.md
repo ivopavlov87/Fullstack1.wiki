@@ -1,4 +1,12 @@
-# Routes
+# Frontend Routes
+
+* Root
+  * App
+     * Landing splash with sign up/log in that will turn into the NavBar
+     * Other components will go here
+     * Footer
+
+## Defined in App, will render between Nav and Footer
 
 ***
 
